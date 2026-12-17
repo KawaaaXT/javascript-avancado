@@ -13,7 +13,7 @@ app.get('/', (req, res) => { // GET (LER) req(REQUISIÇÃO), res(RESPOSTA)
     res.send(`
         <form action= "/" method="POST">
         Nome: <input type="text" name="text2">
-        <button>Enviar</button>
+        <button>Envie o Formulario</button>
 
         </form>
         `)
